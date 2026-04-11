@@ -57,7 +57,7 @@ def edit_selected_user():
 
     # messagebox.showinfo("Info", f"Current selection, {username}, {password}, {firstname}, {mi}, {lastname}, {email}, {status}, {organization}")
     script_name = "accountadmin.py"
-    command = f"python {script_name} {username} \"{password}\" {firstname} \"{mi}\" {lastname} \"{email}\" \"{status}\" {organization}"
+    command = f"python {script_name} {username} \"{password}\" {firstname} \"{mi}\" {lastname} \"{email}\" {status} \" {organization}"
 
     os.system(command)
     load_data()

@@ -55,7 +55,6 @@ def edit_selected_tablenum():
     # messagebox.showinfo("Info", f"Current selection, {table}, {priority}, {seats}, {event}")
     script_name = "tableadmin.py"
     command = f"python {script_name} {tablenum} \"{priority}\" {seats} \" {event}"
-
     os.system(command)
     load_data()
 
